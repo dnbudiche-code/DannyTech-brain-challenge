@@ -1,0 +1,860 @@
+[
+  {
+    "id": "DT-0001",
+    "category": "Biology",
+    "question": "A deficiency of which nutrient causes scurvy?",
+    "options": {
+      "A": "Vitamin C",
+      "B": "Vitamin B12",
+      "C": "Folate",
+      "D": "Vitamin D"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": "DT-0002",
+    "category": "Biology",
+    "question": "Which part of a plant develops into a seed after fertilisation?",
+    "options": {
+      "A": "Xylem",
+      "B": "Phloem",
+      "C": "Ovule",
+      "D": "Stigma"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": "DT-0003",
+    "category": "Biology",
+    "question": "To which group does the frog belong?",
+    "options": {
+      "A": "Fish",
+      "B": "Amphibians",
+      "C": "Insects",
+      "D": "Echinoderms"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0004",
+    "category": "Biology",
+    "question": "Which cell structure modifies and packages proteins?",
+    "options": {
+      "A": "Golgi apparatus",
+      "B": "Cell wall",
+      "C": "Ribosome",
+      "D": "Smooth endoplasmic reticulum"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": "DT-0005",
+    "category": "Biology",
+    "question": "Which blood component, vessel or molecule carries amino acids to the ribosome?",
+    "options": {
+      "A": "Lymphocyte",
+      "B": "DNA",
+      "C": "Transfer RNA",
+      "D": "Vein"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": "DT-0006",
+    "category": "Biology",
+    "question": "To which group does the octopus belong?",
+    "options": {
+      "A": "Molluscs",
+      "B": "Cnidarians",
+      "C": "Insects",
+      "D": "Amphibians"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": "DT-0007",
+    "category": "Biology",
+    "question": "To which group does the shark belong?",
+    "options": {
+      "A": "Echinoderms",
+      "B": "Annelids",
+      "C": "Fish",
+      "D": "Arachnids"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": "DT-0008",
+    "category": "Biology",
+    "question": "Which human organ or gland produces insulin?",
+    "options": {
+      "A": "Urinary bladder",
+      "B": "Pancreas",
+      "C": "Kidney",
+      "D": "Heart"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0009",
+    "category": "Biology",
+    "question": "What is the term for the breakdown of large food molecules into small soluble ones?",
+    "options": {
+      "A": "Transcription",
+      "B": "Mitosis",
+      "C": "Digestion",
+      "D": "Homeostasis"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": "DT-0010",
+    "category": "Biology",
+    "question": "What is the term for net movement of particles from high to low concentration?",
+    "options": {
+      "A": "Pollination",
+      "B": "Osmosis",
+      "C": "Diffusion",
+      "D": "Translation"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": "DT-0011",
+    "category": "Biology",
+    "question": "Which part of a plant transports water upward?",
+    "options": {
+      "A": "Anther",
+      "B": "Phloem",
+      "C": "Root hair cell",
+      "D": "Xylem"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0012",
+    "category": "Biology",
+    "question": "Which blood component, vessel or molecule carries oxygen in red blood cells?",
+    "options": {
+      "A": "Plasma",
+      "B": "Artery",
+      "C": "Haemoglobin",
+      "D": "Enzyme"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": "DT-0013",
+    "category": "Biology",
+    "question": "Which human organ or gland secretes hydrochloric acid for digestion?",
+    "options": {
+      "A": "Urinary bladder",
+      "B": "Stomach",
+      "C": "Thyroid gland",
+      "D": "Liver"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0014",
+    "category": "Biology",
+    "question": "What is the term for maintenance of a stable internal environment?",
+    "options": {
+      "A": "Diffusion",
+      "B": "Translocation",
+      "C": "Homeostasis",
+      "D": "Active transport"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": "DT-0015",
+    "category": "Biology",
+    "question": "Which blood component, vessel or molecule stores genetic information in humans?",
+    "options": {
+      "A": "Transfer RNA",
+      "B": "DNA",
+      "C": "Plasma",
+      "D": "Vein"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0016",
+    "category": "Biology",
+    "question": "A deficiency of which nutrient causes pellagra?",
+    "options": {
+      "A": "Vitamin C",
+      "B": "Vitamin D",
+      "C": "Vitamin B3",
+      "D": "Vitamin B12"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": "DT-0017",
+    "category": "Biology",
+    "question": "Which blood component, vessel or molecule produces antibodies?",
+    "options": {
+      "A": "Platelet",
+      "B": "Capillary",
+      "C": "Vein",
+      "D": "Lymphocyte"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0018",
+    "category": "Biology",
+    "question": "Which part of a plant has pores for gas exchange?",
+    "options": {
+      "A": "Phloem",
+      "B": "Ovule",
+      "C": "Root hair cell",
+      "D": "Stoma"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0019",
+    "category": "Biology",
+    "question": "Which blood component, vessel or molecule is the liquid part of blood?",
+    "options": {
+      "A": "Vein",
+      "B": "Enzyme",
+      "C": "Plasma",
+      "D": "Capillary"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": "DT-0020",
+    "category": "Biology",
+    "question": "Which human organ or gland pumps blood around the body?",
+    "options": {
+      "A": "Urinary bladder",
+      "B": "Heart",
+      "C": "Kidney",
+      "D": "Cerebellum"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0021",
+    "category": "Biology",
+    "question": "To which group does the crocodile belong?",
+    "options": {
+      "A": "Reptiles",
+      "B": "Mammals",
+      "C": "Molluscs",
+      "D": "Annelids"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": "DT-0022",
+    "category": "Biology",
+    "question": "Which cell structure makes ribosomal subunits?",
+    "options": {
+      "A": "Chloroplast",
+      "B": "Nucleolus",
+      "C": "Mitochondrion",
+      "D": "Cell membrane"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0023",
+    "category": "Biology",
+    "question": "To which group does the crab belong?",
+    "options": {
+      "A": "Echinoderms",
+      "B": "Insects",
+      "C": "Crustaceans",
+      "D": "Molluscs"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": "DT-0024",
+    "category": "Biology",
+    "question": "A deficiency of which nutrient causes rickets in children?",
+    "options": {
+      "A": "Iodine",
+      "B": "Vitamin D",
+      "C": "Folate",
+      "D": "Protein"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0025",
+    "category": "Biology",
+    "question": "A deficiency of which nutrient causes pernicious anaemia?",
+    "options": {
+      "A": "Vitamin B12",
+      "B": "Vitamin B1",
+      "C": "Vitamin D",
+      "D": "Protein"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": "DT-0026",
+    "category": "Biology",
+    "question": "To which group does the butterfly belong?",
+    "options": {
+      "A": "Annelids",
+      "B": "Insects",
+      "C": "Cnidarians",
+      "D": "Mammals"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0027",
+    "category": "Biology",
+    "question": "A deficiency of which nutrient causes impaired blood clotting?",
+    "options": {
+      "A": "Iodine",
+      "B": "Vitamin A",
+      "C": "Vitamin K",
+      "D": "Vitamin B12"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": "DT-0028",
+    "category": "Biology",
+    "question": "What is the term for transfer of pollen from anther to stigma?",
+    "options": {
+      "A": "Translation",
+      "B": "Pollination",
+      "C": "Diffusion",
+      "D": "Excretion"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0029",
+    "category": "Biology",
+    "question": "A deficiency of which nutrient causes goitre?",
+    "options": {
+      "A": "Iodine",
+      "B": "Vitamin K",
+      "C": "Folate",
+      "D": "Protein"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": "DT-0030",
+    "category": "Biology",
+    "question": "Which cell structure controls what enters and leaves the cell?",
+    "options": {
+      "A": "Cell membrane",
+      "B": "Smooth endoplasmic reticulum",
+      "C": "Golgi apparatus",
+      "D": "Nucleus"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": "DT-0031",
+    "category": "Biology",
+    "question": "Which human organ or gland coordinates balance and fine movement?",
+    "options": {
+      "A": "Cerebellum",
+      "B": "Adrenal gland",
+      "C": "Liver",
+      "D": "Stomach"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": "DT-0032",
+    "category": "Biology",
+    "question": "What is the term for the movement of water across a partially permeable membrane?",
+    "options": {
+      "A": "Osmosis",
+      "B": "Translation",
+      "C": "Germination",
+      "D": "Digestion"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": "DT-0033",
+    "category": "Biology",
+    "question": "A deficiency of which nutrient causes neural tube defects when lacking in early pregnancy?",
+    "options": {
+      "A": "Protein",
+      "B": "Iodine",
+      "C": "Vitamin A",
+      "D": "Folate"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0034",
+    "category": "Biology",
+    "question": "Which human organ or gland is the main site of gas exchange?",
+    "options": {
+      "A": "Urinary bladder",
+      "B": "Lung",
+      "C": "Adrenal gland",
+      "D": "Thyroid gland"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0035",
+    "category": "Biology",
+    "question": "Which cell structure synthesises lipids?",
+    "options": {
+      "A": "Mitochondrion",
+      "B": "Smooth endoplasmic reticulum",
+      "C": "Lysosome",
+      "D": "Nucleolus"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0036",
+    "category": "Biology",
+    "question": "What is the term for copying DNA into messenger RNA?",
+    "options": {
+      "A": "Osmosis",
+      "B": "Digestion",
+      "C": "Transcription",
+      "D": "Fertilisation"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": "DT-0037",
+    "category": "Biology",
+    "question": "Which part of a plant receives pollen?",
+    "options": {
+      "A": "Xylem",
+      "B": "Anther",
+      "C": "Ovule",
+      "D": "Stigma"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0038",
+    "category": "Biology",
+    "question": "To which group does the jellyfish belong?",
+    "options": {
+      "A": "Crustaceans",
+      "B": "Birds",
+      "C": "Molluscs",
+      "D": "Cnidarians"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0039",
+    "category": "Biology",
+    "question": "What is the term for division producing gametes?",
+    "options": {
+      "A": "Meiosis",
+      "B": "Translocation",
+      "C": "Excretion",
+      "D": "Transcription"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": "DT-0040",
+    "category": "Biology",
+    "question": "Which blood component, vessel or molecule is where exchange with tissues occurs?",
+    "options": {
+      "A": "Haemoglobin",
+      "B": "Capillary",
+      "C": "Artery",
+      "D": "Plasma"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0041",
+    "category": "Biology",
+    "question": "A deficiency of which nutrient causes beriberi?",
+    "options": {
+      "A": "Vitamin B1",
+      "B": "Vitamin C",
+      "C": "Iodine",
+      "D": "Vitamin D"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": "DT-0042",
+    "category": "Biology",
+    "question": "Which human organ or gland absorbs most water from undigested food?",
+    "options": {
+      "A": "Stomach",
+      "B": "Large intestine",
+      "C": "Adrenal gland",
+      "D": "Gallbladder"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0043",
+    "category": "Biology",
+    "question": "What is the term for making a protein from an mRNA template?",
+    "options": {
+      "A": "Pollination",
+      "B": "Translation",
+      "C": "Osmosis",
+      "D": "Digestion"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0044",
+    "category": "Biology",
+    "question": "Which blood component, vessel or molecule returns blood to the heart and often has valves?",
+    "options": {
+      "A": "Capillary",
+      "B": "Haemoglobin",
+      "C": "Plasma",
+      "D": "Vein"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0045",
+    "category": "Biology",
+    "question": "Which blood component, vessel or molecule speeds up reactions as a biological catalyst?",
+    "options": {
+      "A": "Capillary",
+      "B": "Enzyme",
+      "C": "Plasma",
+      "D": "Artery"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0046",
+    "category": "Biology",
+    "question": "A deficiency of which nutrient causes kwashiorkor?",
+    "options": {
+      "A": "Vitamin B12",
+      "B": "Vitamin C",
+      "C": "Protein",
+      "D": "Vitamin B3"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": "DT-0047",
+    "category": "Biology",
+    "question": "To which group does the bat belong?",
+    "options": {
+      "A": "Arachnids",
+      "B": "Annelids",
+      "C": "Reptiles",
+      "D": "Mammals"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0048",
+    "category": "Biology",
+    "question": "To which group does the starfish belong?",
+    "options": {
+      "A": "Molluscs",
+      "B": "Birds",
+      "C": "Cnidarians",
+      "D": "Echinoderms"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0049",
+    "category": "Biology",
+    "question": "Which cell structure produces most of a cell's ATP?",
+    "options": {
+      "A": "Chloroplast",
+      "B": "Cell wall",
+      "C": "Mitochondrion",
+      "D": "Golgi apparatus"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": "DT-0050",
+    "category": "Biology",
+    "question": "Which human organ or gland produces bile?",
+    "options": {
+      "A": "Pituitary gland",
+      "B": "Liver",
+      "C": "Lung",
+      "D": "Cerebellum"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0051",
+    "category": "Biology",
+    "question": "Which part of a plant absorbs water from the soil?",
+    "options": {
+      "A": "Stoma",
+      "B": "Stigma",
+      "C": "Anther",
+      "D": "Root hair cell"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0052",
+    "category": "Biology",
+    "question": "What is the term for the start of growth of a seed?",
+    "options": {
+      "A": "Excretion",
+      "B": "Diffusion",
+      "C": "Fertilisation",
+      "D": "Germination"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0053",
+    "category": "Biology",
+    "question": "Which cell structure is made mainly of cellulose in plants?",
+    "options": {
+      "A": "Smooth endoplasmic reticulum",
+      "B": "Ribosome",
+      "C": "Nucleus",
+      "D": "Cell wall"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0054",
+    "category": "Biology",
+    "question": "What is the term for a cell engulfing solid particles?",
+    "options": {
+      "A": "Digestion",
+      "B": "Phagocytosis",
+      "C": "Pollination",
+      "D": "Meiosis"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0055",
+    "category": "Biology",
+    "question": "What is the term for division producing two genetically identical nuclei?",
+    "options": {
+      "A": "Diffusion",
+      "B": "Mitosis",
+      "C": "Homeostasis",
+      "D": "Translation"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0056",
+    "category": "Biology",
+    "question": "To which group does the earthworm belong?",
+    "options": {
+      "A": "Mammals",
+      "B": "Annelids",
+      "C": "Cnidarians",
+      "D": "Amphibians"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0057",
+    "category": "Biology",
+    "question": "Which cell structure is the site of protein synthesis?",
+    "options": {
+      "A": "Lysosome",
+      "B": "Nucleolus",
+      "C": "Nucleus",
+      "D": "Ribosome"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0058",
+    "category": "Biology",
+    "question": "Which human organ or gland secretes thyroxine?",
+    "options": {
+      "A": "Large intestine",
+      "B": "Small intestine",
+      "C": "Pituitary gland",
+      "D": "Thyroid gland"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0059",
+    "category": "Biology",
+    "question": "Which human organ or gland stores urine?",
+    "options": {
+      "A": "Liver",
+      "B": "Cerebellum",
+      "C": "Urinary bladder",
+      "D": "Gallbladder"
+    },
+    "correct_answer": "C"
+  },
+  {
+    "id": "DT-0060",
+    "category": "Biology",
+    "question": "Which blood component, vessel or molecule carries blood away from the heart?",
+    "options": {
+      "A": "Vein",
+      "B": "Transfer RNA",
+      "C": "Plasma",
+      "D": "Artery"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0061",
+    "category": "Biology",
+    "question": "A deficiency of which nutrient causes night blindness?",
+    "options": {
+      "A": "Vitamin A",
+      "B": "Vitamin B3",
+      "C": "Vitamin B1",
+      "D": "Vitamin C"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": "DT-0062",
+    "category": "Biology",
+    "question": "Which part of a plant develops into a fruit?",
+    "options": {
+      "A": "Stigma",
+      "B": "Ovary",
+      "C": "Anther",
+      "D": "Xylem"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0063",
+    "category": "Biology",
+    "question": "Which human organ or gland is the main site of nutrient absorption?",
+    "options": {
+      "A": "Gallbladder",
+      "B": "Cerebellum",
+      "C": "Urinary bladder",
+      "D": "Small intestine"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0064",
+    "category": "Biology",
+    "question": "What is the term for movement of substances against a concentration gradient using energy?",
+    "options": {
+      "A": "Translation",
+      "B": "Osmosis",
+      "C": "Fertilisation",
+      "D": "Active transport"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0065",
+    "category": "Biology",
+    "question": "To which group does the penguin belong?",
+    "options": {
+      "A": "Mammals",
+      "B": "Crustaceans",
+      "C": "Fish",
+      "D": "Birds"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0066",
+    "category": "Biology",
+    "question": "Which human organ or gland filters blood to form urine?",
+    "options": {
+      "A": "Lung",
+      "B": "Pancreas",
+      "C": "Heart",
+      "D": "Kidney"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0067",
+    "category": "Biology",
+    "question": "Which human organ or gland releases adrenaline?",
+    "options": {
+      "A": "Adrenal gland",
+      "B": "Urinary bladder",
+      "C": "Heart",
+      "D": "Kidney"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": "DT-0068",
+    "category": "Biology",
+    "question": "To which group does the spider belong?",
+    "options": {
+      "A": "Molluscs",
+      "B": "Arachnids",
+      "C": "Echinoderms",
+      "D": "Crustaceans"
+    },
+    "correct_answer": "B"
+  },
+  {
+    "id": "DT-0069",
+    "category": "Biology",
+    "question": "Which cell structure contains most of a eukaryotic cell's DNA?",
+    "options": {
+      "A": "Nucleus",
+      "B": "Mitochondrion",
+      "C": "Nucleolus",
+      "D": "Smooth endoplasmic reticulum"
+    },
+    "correct_answer": "A"
+  },
+  {
+    "id": "DT-0070",
+    "category": "Biology",
+    "question": "Which part of a plant produces pollen?",
+    "options": {
+      "A": "Xylem",
+      "B": "Stigma",
+      "C": "Ovule",
+      "D": "Anther"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0071",
+    "category": "Biology",
+    "question": "What is the term for the fusion of male and female gametes?",
+    "options": {
+      "A": "Transpiration",
+      "B": "Germination",
+      "C": "Digestion",
+      "D": "Fertilisation"
+    },
+    "correct_answer": "D"
+  },
+  {
+    "id": "DT-0072",
+    "category": "Biology",
+    "question": "What is the term for transport of sugars through the phloem?",
+    "options": {
+      "A": "Digestion",
+      "B": "Translocatio
